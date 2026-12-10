@@ -2,7 +2,7 @@
 <rss version="2.0">
   <channel>
     <title>AI Research Radar — Daily ML &amp; AI Digest</title>
-    <link>https://github.com/AM-mirzanejad/-usage-</link>
+    <link>https://github.com/AM-mirzanejad/ai-research-radar</link>
     <description>Daily curated Hugging Face Trending &amp; arXiv AI/ML papers with BibTeX &amp; code links.</description>
     <lastBuildDate>2026-12-10</lastBuildDate>
     <item>
@@ -48,16 +48,16 @@
       <description>[Trending HF] A new benchmark evaluates multimodal large language model agents over ten consecutive workdays in six realistic workplaces, testing continual interaction, cross-day memory, and self-improvement through reusable workspace notes and control code. (PDF: https://arxiv.org/pdf/2612.15352.pdf)</description>
     </item>
     <item>
-      <title>Bind-and-Reconstruct Post-Training for VLA In-Context Learning</title>
-      <link>https://arxiv.org/abs/2612.14355</link>
-      <guid isPermaLink="false">2612.14355</guid>
-      <description>[Trending HF] BRIDGE is a post-training method that improves in-context learning in vision-language-action policies by binding action tokens to observation and instruction tokens and reconstructing demonstration actions, enabling better adaptation to new tasks. (PDF: https://arxiv.org/pdf/2612.14355.pdf)</description>
-    </item>
-    <item>
       <title>MaskWM: Object-Centric World Modeling via Mask-Derived Geometry</title>
       <link>https://arxiv.org/abs/2612.07627</link>
       <guid isPermaLink="false">2612.07627</guid>
       <description>[Trending HF] MaskWM is an object-centric world model that represents each tracked object with mask-derived 5D geometry and pooled appearance features, using a causal tracker and Transformer dynamics predictor to improve motion prediction and physical reasoning. (PDF: https://arxiv.org/pdf/2612.07627.pdf)</description>
+    </item>
+    <item>
+      <title>The Erasure Index: Your Model Still Remembers What It Unlearned</title>
+      <link>https://arxiv.org/abs/2612.05870</link>
+      <guid isPermaLink="false">2612.05870</guid>
+      <description>[Trending HF] The Erasure Index distinguishes truly removed facts from merely hidden ones by measuring how quickly models relearn forgotten facts relative to learning invented facts, revealing that most apparent unlearning is hiding rather than removal. (PDF: https://arxiv.org/pdf/2612.05870.pdf)</description>
     </item>
     <item>
       <title>Training at Long Context via an Adaptive-Size Refreshable Memory</title>
@@ -96,16 +96,16 @@
       <description>[Trending HF] A memory-writing agent trained with reinforcement learning and a dual reward transforms isolated image captions into personalized visual memories, improving downstream question answering while reducing token usage. (PDF: https://arxiv.org/pdf/2612.15489.pdf)</description>
     </item>
     <item>
+      <title>MiniMax Code: Harness Engineering for Agent Efficiency</title>
+      <link>https://arxiv.org/abs/2612.13801</link>
+      <guid isPermaLink="false">2612.13801</guid>
+      <description>[Trending HF] Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores converge, per-task token cost varies nearly threefold. Because an agent that saves compute by exhausting its user merely shifts the bill into a human... (PDF: https://arxiv.org/pdf/2612.13801.pdf)</description>
+    </item>
+    <item>
       <title>MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving</title>
       <link>https://arxiv.org/abs/2612.09588</link>
       <guid isPermaLink="false">2612.09588</guid>
       <description>[Trending HF] Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting dynamically across steps, retaining the full KV state remains essential, quickly exhausting GPU HBM and costly host DRAM. Offloading cold KV ... (PDF: https://arxiv.org/pdf/2612.09588.pdf)</description>
-    </item>
-    <item>
-      <title>The Erasure Index: Your Model Still Remembers What It Unlearned</title>
-      <link>https://arxiv.org/abs/2612.05870</link>
-      <guid isPermaLink="false">2612.05870</guid>
-      <description>[Trending HF] The Erasure Index distinguishes truly removed facts from merely hidden ones by measuring how quickly models relearn forgotten facts relative to learning invented facts, revealing that most apparent unlearning is hiding rather than removal. (PDF: https://arxiv.org/pdf/2612.05870.pdf)</description>
     </item>
     <item>
       <title>Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents</title>

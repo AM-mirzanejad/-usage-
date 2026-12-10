@@ -265,7 +265,7 @@ def render_rss(date_str: str, papers: list[dict]) -> str:
         '<rss version="2.0">\n'
         "  <channel>\n"
         "    <title>AI Research Radar — Daily ML &amp; AI Digest</title>\n"
-        "    <link>https://github.com/AM-mirzanejad/-usage-</link>\n"
+        "    <link>https://github.com/AM-mirzanejad/ai-research-radar</link>\n"
         "    <description>Daily curated Hugging Face Trending &amp; arXiv AI/ML papers with BibTeX &amp; code links.</description>\n"
         f"    <lastBuildDate>{date_str}</lastBuildDate>\n"
         + "\n".join(items_xml)
@@ -297,7 +297,7 @@ def render_readme(date_str: str, papers: list[dict], archive_dates: list[str]) -
             "  <h1>🛰️ AI Research Radar</h1>",
             "  <p><strong>Daily Trending AI/ML Papers • Hugging Face + arXiv • Auto-Generated BibTeX, RSS &amp; Live Search App</strong></p>",
             "  <p>",
-            '    <a href="https://am-mirzanejad.github.io/-usage-/"><img src="https://img.shields.io/badge/Live_Web_App-Search_%26_Copy_BibTeX-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Web App" /></a>',
+            '    <a href="https://am-mirzanejad.github.io/ai-research-radar/"><img src="https://img.shields.io/badge/Live_Web_App-Search_%26_Copy_BibTeX-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Web App" /></a>',
             '    <a href="./feed.xml"><img src="https://img.shields.io/badge/RSS_Feed-Subscribe-F59E0B?style=for-the-badge&logo=rss&logoColor=white" alt="RSS Feed" /></a>',
             f'    <a href="./digests/{date_str}.bib"><img src="https://img.shields.io/badge/BibTeX-Download_Today-10B981?style=for-the-badge&logo=latex&logoColor=white" alt="BibTeX" /></a>',
             "  </p>",

@@ -214,37 +214,6 @@
       ]
     },
     {
-      "id": "2612.14355",
-      "source": "Hugging Face Daily",
-      "title": "Bind-and-Reconstruct Post-Training for VLA In-Context Learning",
-      "authors": [
-        "Taewook Kang",
-        "Minjae Lee",
-        "Minjae Lee",
-        "Jonghyun Choi"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-09",
-      "upvotes": 13,
-      "keywords": [
-        "Vision-Language-Action (VLA) policies",
-        "fine-tuning",
-        "In-Context Learning (ICL)",
-        "post-training",
-        "pretrained VLA policies"
-      ],
-      "summary": "BRIDGE is a post-training method that improves in-context learning in vision-language-action policies by binding action tokens to observation and instruction tokens and reconstructing demonstration actions, enabling better adaptation to new tasks.",
-      "abs_url": "https://arxiv.org/abs/2612.14355",
-      "pdf_url": "https://arxiv.org/pdf/2612.14355.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.14355",
-      "code_url": null,
-      "bibtex": "@article{kang2026_2612_14355,\n  title={Bind-and-Reconstruct Post-Training for VLA In-Context Learning},\n  author={Taewook Kang and Minjae Lee and Minjae Lee and Jonghyun Choi},\n  journal={arXiv preprint arXiv:2612.14355},\n  year={2026},\n  url={https://arxiv.org/abs/2612.14355}\n}",
-      "matched_topics": []
-    },
-    {
       "id": "2612.07627",
       "source": "Hugging Face Daily",
       "title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
@@ -277,6 +246,37 @@
         "Reasoning",
         "Transformer"
       ]
+    },
+    {
+      "id": "2612.05870",
+      "source": "Hugging Face Daily",
+      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "authors": [
+        "Anna Borisiuk",
+        "Andrey Savchenko",
+        "Alexander Panchenko",
+        "Elena Tutubalina"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-03",
+      "upvotes": 3,
+      "keywords": [
+        "unlearning benchmarks",
+        "removed knowledge",
+        "hidden knowledge",
+        "Erasure Index",
+        "relearning"
+      ],
+      "summary": "The Erasure Index distinguishes truly removed facts from merely hidden ones by measuring how quickly models relearn forgotten facts relative to learning invented facts, revealing that most apparent unlearning is hiding rather than removal.",
+      "abs_url": "https://arxiv.org/abs/2612.05870",
+      "pdf_url": "https://arxiv.org/pdf/2612.05870.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.05870",
+      "code_url": null,
+      "bibtex": "@article{borisiuk2026_2612_05870,\n  title={The Erasure Index: Your Model Still Remembers What It Unlearned},\n  author={Anna Borisiuk and Andrey Savchenko and Alexander Panchenko and Elena Tutubalina},\n  journal={arXiv preprint arXiv:2612.05870},\n  year={2026},\n  url={https://arxiv.org/abs/2612.05870}\n}",
+      "matched_topics": []
     },
     {
       "id": "2612.10052",
@@ -479,6 +479,34 @@
       ]
     },
     {
+      "id": "2612.13801",
+      "source": "Hugging Face Daily",
+      "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+      "authors": [
+        "MiniMax Code",
+        "Bowen Mao",
+        "Canyu Cai",
+        "Chenhao Zhang",
+        "Chunfu Zhou"
+      ],
+      "categories": [
+        "Trending HF"
+      ],
+      "domain": "Trending HF",
+      "published": "2026-12-08",
+      "upvotes": 0,
+      "keywords": [],
+      "summary": "Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores converge, per-task token cost varies nearly threefold. Because an agent that saves compute by exhausting its user merely shifts the bill into a human...",
+      "abs_url": "https://arxiv.org/abs/2612.13801",
+      "pdf_url": "https://arxiv.org/pdf/2612.13801.pdf",
+      "hf_url": "https://huggingface.co/papers/2612.13801",
+      "code_url": null,
+      "bibtex": "@article{code2026_2612_13801,\n  title={MiniMax Code: Harness Engineering for Agent Efficiency},\n  author={MiniMax Code and Bowen Mao and Canyu Cai and Chenhao Zhang and Chunfu Zhou},\n  journal={arXiv preprint arXiv:2612.13801},\n  year={2026},\n  url={https://arxiv.org/abs/2612.13801}\n}",
+      "matched_topics": [
+        "Agent"
+      ]
+    },
+    {
       "id": "2612.09588",
       "source": "Hugging Face Daily",
       "title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
@@ -508,37 +536,6 @@
         "Reasoning",
         "RAG"
       ]
-    },
-    {
-      "id": "2612.05870",
-      "source": "Hugging Face Daily",
-      "title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
-      "authors": [
-        "Anna Borisiuk",
-        "Andrey Savchenko",
-        "Alexander Panchenko",
-        "Elena Tutubalina"
-      ],
-      "categories": [
-        "Trending HF"
-      ],
-      "domain": "Trending HF",
-      "published": "2026-12-03",
-      "upvotes": 0,
-      "keywords": [
-        "unlearning benchmarks",
-        "removed knowledge",
-        "hidden knowledge",
-        "Erasure Index",
-        "relearning"
-      ],
-      "summary": "The Erasure Index distinguishes truly removed facts from merely hidden ones by measuring how quickly models relearn forgotten facts relative to learning invented facts, revealing that most apparent unlearning is hiding rather than removal.",
-      "abs_url": "https://arxiv.org/abs/2612.05870",
-      "pdf_url": "https://arxiv.org/pdf/2612.05870.pdf",
-      "hf_url": "https://huggingface.co/papers/2612.05870",
-      "code_url": null,
-      "bibtex": "@article{borisiuk2026_2612_05870,\n  title={The Erasure Index: Your Model Still Remembers What It Unlearned},\n  author={Anna Borisiuk and Andrey Savchenko and Alexander Panchenko and Elena Tutubalina},\n  journal={arXiv preprint arXiv:2612.05870},\n  year={2026},\n  url={https://arxiv.org/abs/2612.05870}\n}",
-      "matched_topics": []
     },
     {
       "id": "2609.27461",
