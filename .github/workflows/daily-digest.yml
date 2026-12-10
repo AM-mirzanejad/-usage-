@@ -1,0 +1,32 @@
+name: Daily AI Research Digest
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-digest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest arXiv AI/ML papers
+        run: python3 digest.py
+
+      - name: Commit new digest if updated
+        run: |
+          git config user.name "AM-mirzanejad"
+          git config user.email "am.mirzanejad@gmail.com"
+          git add README.md digests/
+          if ! git diff --staged --quiet; then
+            git commit -m "docs(digest): update daily arXiv AI/ML research digest"
+            git push
+          fi
