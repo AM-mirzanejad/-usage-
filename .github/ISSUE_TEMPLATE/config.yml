@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "🛰️ Live AI Research Radar Web App"
+    url: "https://am-mirzanejad.github.io/ai-research-radar/"
+    about: "Browse today's papers, filter by code availability, and copy BibTeX"

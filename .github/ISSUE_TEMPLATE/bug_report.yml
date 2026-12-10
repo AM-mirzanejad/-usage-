@@ -1,0 +1,31 @@
+name: "🐛 Bug Report"
+description: "Report an issue with arXiv/HF fetching, BibTeX export, RSS feed, or the Web Radar"
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: "Affected Component"
+      options:
+        - "digest.py (arXiv / Hugging Face Fetcher)"
+        - "BibTeX Export (.bib)"
+        - "RSS Feed (feed.xml)"
+        - "Web Radar (docs/index.html)"
+        - "GitHub Actions Workflow"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "What happened?"
+      placeholder: "Describe the bug or error output..."
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: "Steps to Reproduce"
+      placeholder: "1. Run python3 digest.py...\n2. Observe..."
+    validations:
+      required: true

@@ -1,0 +1,12 @@
+name: "✨ Feature / Topic Request"
+description: "Suggest a new paper source, CLI option, filter, or Web Radar enhancement"
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: "Feature Description"
+      placeholder: "What source, filter, or export format would make AI Research Radar more useful?"
+    validations:
+      required: true
