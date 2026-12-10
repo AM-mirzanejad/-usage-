@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" width="1120" height="460">
+  <rect width="1120" height="460" rx="18" fill="#050d1a"/>
+  <rect x="0" y="0" width="1120" height="62" rx="18" fill="#081428"/>
+  <line x1="0" y1="62" x2="1120" y2="62" stroke="#1e3a8a" stroke-width="1.5"/>
+  <text x="26" y="34" fill="#f8fafc" font-family="Inter,sans-serif" font-size="18" font-weight="800">📡 AI Research Radar</text>
+  <rect x="218" y="18" width="42" height="22" rx="6" fill="#0ea5e9"/>
+  <text x="226" y="33" fill="#04101e" font-family="Inter,sans-serif" font-size="11" font-weight="800">v2.0</text>
+  <text x="26" y="50" fill="#94a3b8" font-family="Inter,sans-serif" font-size="11">Daily HF &amp; arXiv Papers • Live arXiv Search • Reading List • BibTeX / RIS / APA / IEEE • EN / فارسی</text>
+
+  <!-- Search & Topic Pills -->
+  <rect x="26" y="78" width="1068" height="82" rx="14" fill="#0b1c36" stroke="#1e3a8a"/>
+  <rect x="42" y="92" width="660" height="28" rx="8" fill="#061021" stroke="#1e3a8a"/>
+  <text x="54" y="110" fill="#94a3b8" font-family="Inter,sans-serif" font-size="11">Filter loaded papers or search all of arXiv...</text>
+  <rect x="712" y="92" width="142" height="28" rx="8" fill="#0ea5e9"/>
+  <text x="726" y="110" fill="#04101e" font-family="Inter,sans-serif" font-size="11" font-weight="800">🔎 Search All arXiv</text>
+  <g font-family="Inter,sans-serif" font-size="10.5" font-weight="700">
+    <rect x="42" y="128" width="90" height="22" rx="11" fill="#0ea5e9"/><text x="54" y="143" fill="#04101e">All Topics (45)</text>
+    <rect x="140" y="128" width="76" height="22" rx="11" fill="#071327" stroke="#1e3a8a"/><text x="154" y="143" fill="#94a3b8">LLM (18)</text>
+    <rect x="224" y="128" width="82" height="22" rx="11" fill="#071327" stroke="#1e3a8a"/><text x="236" y="143" fill="#94a3b8">Vision (12)</text>
+    <rect x="314" y="128" width="84" height="22" rx="11" fill="#071327" stroke="#1e3a8a"/><text x="326" y="143" fill="#94a3b8">Agents (9)</text>
+    <rect x="406" y="128" width="94" height="22" rx="11" fill="#071327" stroke="#1e3a8a"/><text x="418" y="143" fill="#94a3b8">Reasoning (7)</text>
+    <rect x="508" y="128" width="96" height="22" rx="11" fill="#071327" stroke="#1e3a8a"/><text x="520" y="143" fill="#94a3b8">Medical AI (4)</text>
+  </g>
+
+  <!-- 2 Paper Cards -->
+  <g transform="translate(26,178)">
+    <rect width="524" height="256" rx="14" fill="#0b1c36" stroke="#1e3a8a"/>
+    <text x="18" y="28" fill="#94a3b8" font-family="Inter,sans-serif" font-size="11">Hugging Face Daily • 2026-12-07</text>
+    <text x="466" y="28" fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="800">▲ 45</text>
+    <rect x="18" y="40" width="56" height="20" rx="10" fill="#0ea5e9" fill-opacity="0.16"/><text x="30" y="54" fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" font-weight="700">Vision</text>
+    <rect x="82" y="40" width="82" height="20" rx="10" fill="#22c55e" fill-opacity="0.16"/><text x="92" y="54" fill="#4ade80" font-family="Inter,sans-serif" font-size="10" font-weight="700">GitHub Code</text>
+    <text x="18" y="84" fill="#f8fafc" font-family="Inter,sans-serif" font-size="14" font-weight="800">CausalViT: A Native Causal Vision Encoder</text>
+    <text x="18" y="104" fill="#94a3b8" font-family="Inter,sans-serif" font-size="11">Muxi Diao, Lele Yang, Jiankang Chen, Bin Wen</text>
+    <text x="18" y="130" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="11">Scales to millions of visual tokens under constant history memory...</text>
+    <rect x="18" y="156" width="488" height="28" rx="6" fill="#061021" stroke="#1e3a8a"/>
+    <text x="28" y="174" fill="#94a3b8" font-family="Inter,sans-serif" font-size="11">Reading: Done ▾  |  Note: Great baseline for thesis Ch.2</text>
+    <g font-family="Inter,sans-serif" font-size="10.5" font-weight="700">
+      <rect x="18" y="202" width="66" height="26" rx="7" fill="#f59e0b"/><text x="29" y="219" fill="#04101e">★ Saved</text>
+      <rect x="92" y="202" width="54" height="26" rx="7" fill="#0f294a" stroke="#1e3a8a"/><text x="104" y="219" fill="#f8fafc">arXiv</text>
+      <rect x="154" y="202" width="46" height="26" rx="7" fill="#0f294a" stroke="#1e3a8a"/><text x="166" y="219" fill="#f8fafc">PDF</text>
+      <rect x="208" y="202" width="64" height="26" rx="7" fill="#0f294a" stroke="#1e3a8a"/><text x="220" y="219" fill="#f8fafc">BibTeX</text>
+      <rect x="280" y="202" width="50" height="26" rx="7" fill="#0f294a" stroke="#1e3a8a"/><text x="294" y="219" fill="#f8fafc">APA</text>
+      <rect x="338" y="202" width="52" height="26" rx="7" fill="#0f294a" stroke="#1e3a8a"/><text x="352" y="219" fill="#f8fafc">IEEE</text>
+    </g>
+  </g>
+
+  <g transform="translate(570,178)">
+    <rect width="524" height="256" rx="14" fill="#0b1c36" stroke="#1e3a8a"/>
+    <text x="18" y="28" fill="#94a3b8" font-family="Inter,sans-serif" font-size="11">Hugging Face Daily • 2026-12-09</text>
+    <text x="466" y="28" fill="#38bdf8" font-family="Inter,sans-serif" font-size="11" font-weight="800">▲ 42</text>
+    <rect x="18" y="40" width="76" height="20" rx="10" fill="#0ea5e9" fill-opacity="0.16"/><text x="28" y="54" fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" font-weight="700">Multimodal</text>
+    <rect x="102" y="40" width="46" height="20" rx="10" fill="#0ea5e9" fill-opacity="0.16"/><text x="114" y="54" fill="#38bdf8" font-family="Inter,sans-serif" font-size="10" font-weight="700">RAG</text>
+    <text x="18" y="84" fill="#f8fafc" font-family="Inter,sans-serif" font-size="14" font-weight="800">WeMM-Embedding-Omni: Universal Embeddings</text>
+    <text x="18" y="104" fill="#94a3b8" font-family="Inter,sans-serif" font-size="11">Junjie Zhou, Ke Mei, Lei Li, Tianyi Wang</text>
+    <text x="18" y="130" fill="#cbd5e1" font-family="Inter,sans-serif" font-size="11">Universal omnimodal embedding models from 0.9B to 35B-A3B...</text>
+    <rect x="18" y="156" width="488" height="28" rx="6" fill="#061021" stroke="#1e3a8a"/>
+    <text x="28" y="174" fill="#94a3b8" font-family="Inter,sans-serif" font-size="11">Reading: Reading ▾  |  Note: Compare retrieval recall</text>
+    <g font-family="Inter,sans-serif" font-size="10.5" font-weight="700">
+      <rect x="18" y="202" width="66" height="26" rx="7" fill="#0f294a" stroke="#1e3a8a"/><text x="30" y="219" fill="#f8fafc">☆ Save</text>
+      <rect x="92" y="202" width="54" height="26" rx="7" fill="#0f294a" stroke="#1e3a8a"/><text x="104" y="219" fill="#f8fafc">arXiv</text>
+      <rect x="154" y="202" width="46" height="26" rx="7" fill="#0f294a" stroke="#1e3a8a"/><text x="166" y="219" fill="#f8fafc">PDF</text>
+      <rect x="208" y="202" width="64" height="26" rx="7" fill="#0f294a" stroke="#1e3a8a"/><text x="220" y="219" fill="#f8fafc">BibTeX</text>
+      <rect x="280" y="202" width="50" height="26" rx="7" fill="#0f294a" stroke="#1e3a8a"/><text x="294" y="219" fill="#f8fafc">APA</text>
+      <rect x="338" y="202" width="52" height="26" rx="7" fill="#0f294a" stroke="#1e3a8a"/><text x="352" y="219" fill="#f8fafc">IEEE</text>
+    </g>
+  </g>
+</svg>

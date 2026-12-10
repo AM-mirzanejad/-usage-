@@ -1,250 +1,67 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>AI Research Radar — Daily HF &amp; arXiv Digest</title>
-    <style>
-      :root {
-        --bg: #050d1a;
-        --card: #0b1c36;
-        --border: #1e3a8a;
-        --text: #f8fafc;
-        --muted: #94a3b8;
-        --accent: #38bdf8;
-        --accent-strong: #0ea5e9;
-        --gold: #fbbf24;
-        --green: #34d399;
-      }
-      * { box-sizing: border-box; margin: 0; padding: 0; }
-      body {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-        background: radial-gradient(circle at top right, #0f294a 0%, var(--bg) 55%);
-        color: var(--text);
-        min-height: 100vh;
-        line-height: 1.6;
-      }
-      .container { max-width: 1120px; margin: 0 auto; padding: 28px 20px 64px; }
-      header {
-        background: linear-gradient(135deg, #081428, #0f294a);
-        border: 1px solid var(--border);
-        border-radius: 20px;
-        padding: 28px;
-        margin-bottom: 24px;
-        display: flex;
-        flex-wrap: wrap;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px;
-      }
-      h1 { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; }
-      .sub { color: var(--muted); font-size: 0.95rem; margin-top: 4px; }
-      .stats { display: flex; gap: 12px; flex-wrap: wrap; }
-      .stat {
-        background: rgba(15, 41, 74, 0.85);
-        border: 1px solid var(--border);
-        border-radius: 12px;
-        padding: 10px 16px;
-        text-align: center;
-      }
-      .stat b { display: block; font-size: 1.25rem; color: var(--accent); }
-      .stat span { font-size: 0.75rem; color: var(--muted); }
-      .controls {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 12px;
-        margin-bottom: 20px;
-        align-items: center;
-      }
-      input[type="search"] {
-        flex: 1 1 280px;
-        background: var(--card);
-        border: 1px solid var(--border);
-        color: var(--text);
-        padding: 12px 16px;
-        border-radius: 12px;
-        font-size: 0.95rem;
-        outline: none;
-      }
-      input[type="search"]:focus { border-color: var(--accent); }
-      .filters { display: flex; flex-wrap: wrap; gap: 8px; }
-      .pill {
-        background: var(--card);
-        border: 1px solid var(--border);
-        color: var(--muted);
-        padding: 8px 14px;
-        border-radius: 999px;
-        font-size: 0.85rem;
-        font-weight: 600;
-        cursor: pointer;
-        transition: all 0.15s;
-      }
-      .pill.active, .pill:hover {
-        background: var(--accent-strong);
-        border-color: var(--accent);
-        color: #04101e;
-      }
-      .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 16px; }
-      .card {
-        background: var(--card);
-        border: 1px solid var(--border);
-        border-radius: 16px;
-        padding: 20px;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        gap: 12px;
-        transition: transform 0.15s, border-color 0.15s;
-      }
-      .card:hover { transform: translateY(-2px); border-color: var(--accent); }
-      .meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 0.75rem; }
-      .tag {
-        background: rgba(56, 189, 248, 0.14);
-        color: var(--accent);
-        padding: 3px 9px;
-        border-radius: 999px;
-        font-weight: 700;
-      }
-      .tag.upvotes { background: rgba(251, 191, 36, 0.14); color: var(--gold); }
-      .tag.code { background: rgba(52, 211, 153, 0.14); color: var(--green); }
-      .card h2 { font-size: 1.02rem; line-height: 1.4; }
-      .authors { color: var(--muted); font-size: 0.8rem; }
-      .summary { color: #cbd5e1; font-size: 0.86rem; }
-      .actions { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 8px; border-top: 1px solid rgba(30, 58, 138, 0.6); }
-      .btn {
-        font-size: 0.78rem;
-        font-weight: 700;
-        padding: 6px 11px;
-        border-radius: 8px;
-        text-decoration: none;
-        border: 1px solid var(--border);
-        color: var(--text);
-        background: #0f294a;
-        cursor: pointer;
-      }
-      .btn:hover { border-color: var(--accent); color: var(--accent); }
-      .btn.primary { background: var(--accent-strong); color: #04101e; border-color: var(--accent); }
-      .toast {
-        position: fixed;
-        bottom: 24px;
-        right: 24px;
-        background: var(--green);
-        color: #04101e;
-        font-weight: 700;
-        padding: 10px 18px;
-        border-radius: 10px;
-        display: none;
-        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
-      }
-    </style>
+    <title>AI Research Radar — Daily Papers, Live arXiv Search &amp; Reading List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css?v=2" />
   </head>
   <body>
-    <div class="container">
-      <header>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">📡</span>
         <div>
-          <h1>🛰️ AI Research Radar</h1>
-          <p class="sub">Daily Hugging Face Trending + arXiv AI/ML Papers • Updated <span id="updatedAt">—</span></p>
-        </div>
-        <div class="stats">
-          <div class="stat"><b id="totalCount">0</b><span>Papers</span></div>
-          <div class="stat"><b id="hfCount">0</b><span>HF Trending</span></div>
-          <div class="stat"><b id="codeCount">0</b><span>With Code</span></div>
-        </div>
-      </header>
-
-      <div class="controls">
-        <input id="search" type="search" placeholder="Search titles, abstracts, authors, or topics (e.g. LLM, Agent, ECG)..." />
-        <div class="filters" id="filters">
-          <button class="pill active" data-filter="ALL">All</button>
-          <button class="pill" data-filter="HF">🔥 HF Trending</button>
-          <button class="pill" data-filter="CODE">💻 Has Code</button>
-          <button class="pill" data-filter="LLMs & NLP">LLMs &amp; NLP</button>
-          <button class="pill" data-filter="Computer Vision">Computer Vision</button>
-          <button class="pill" data-filter="Machine Learning">ML Core</button>
+          <h1>AI Research Radar <span class="badge">v2.0</span></h1>
+          <p id="uiSubtitle">Daily HF &amp; arXiv Papers • Live arXiv Search • Reading List • BibTeX / RIS</p>
         </div>
       </div>
 
-      <div class="grid" id="grid"></div>
-    </div>
+      <div class="toolbar">
+        <select id="langSelect" aria-label="Language">
+          <option value="en">English (LTR)</option>
+          <option value="fa">فارسی (RTL)</option>
+        </select>
+        <button class="btn" id="btnExportBib" type="button">Export .bib</button>
+        <button class="btn" id="btnExportRis" type="button">Export .ris</button>
+        <button class="btn primary" id="btnExportMd" type="button">Export .md</button>
+        <a class="btn" href="../feed.xml" target="_blank" rel="noreferrer">RSS</a>
+      </div>
+    </header>
 
-    <div class="toast" id="toast">BibTeX copied to clipboard!</div>
+    <main class="container">
+      <section class="kpi-grid">
+        <article class="kpi-card"><span class="kpi-lbl" id="lblTotal">Papers Loaded</span><strong id="kpiTotal">—</strong></article>
+        <article class="kpi-card"><span class="kpi-lbl" id="lblHf">HF Daily Trending</span><strong id="kpiHf">—</strong></article>
+        <article class="kpi-card"><span class="kpi-lbl" id="lblCode">With GitHub Code</span><strong id="kpiCode">—</strong></article>
+        <article class="kpi-card"><span class="kpi-lbl" id="lblSaved">Saved / Reading List</span><strong id="kpiSaved">0</strong></article>
+      </section>
 
-    <script>
-      let allPapers = [];
-      let activeFilter = 'ALL';
+      <section class="panel controls-panel">
+        <div class="search-row">
+          <input id="searchInput" type="search" placeholder="Filter loaded papers or search all of arXiv..." />
+          <button class="btn primary" id="btnLiveArxiv" type="button">🔎 Search All arXiv</button>
+          <select id="sourceSelect" aria-label="Source">
+            <option value="all">All Sources</option>
+            <option value="hf">HuggingFace Daily</option>
+            <option value="arxiv">arXiv Feed</option>
+            <option value="code">With Code</option>
+            <option value="saved">★ Saved Only</option>
+          </select>
+          <select id="sortSelect" aria-label="Sort">
+            <option value="upvotes">Sort: Upvotes</option>
+            <option value="date">Sort: Newest</option>
+          </select>
+        </div>
+        <div class="topic-pills" id="topicPills"></div>
+        <p class="hint" id="statusLine"></p>
+      </section>
 
-      function showToast(msg) {
-        const t = document.getElementById('toast');
-        t.textContent = msg;
-        t.style.display = 'block';
-        setTimeout(() => (t.style.display = 'none'), 2000);
-      }
+      <section id="papersGrid" class="papers-grid"></section>
+    </main>
 
-      function render() {
-        const q = document.getElementById('search').value.trim().toLowerCase();
-        const filtered = allPapers.filter((p) => {
-          if (activeFilter === 'HF' && p.source !== 'Hugging Face Daily') return false;
-          if (activeFilter === 'CODE' && !p.code_url) return false;
-          if (!['ALL', 'HF', 'CODE'].includes(activeFilter) && p.domain !== activeFilter) return false;
-          if (!q) return true;
-          return `${p.title} ${p.summary} ${(p.authors || []).join(' ')} ${(p.matched_topics || []).join(' ')}`.toLowerCase().includes(q);
-        });
-
-        const grid = document.getElementById('grid');
-        grid.innerHTML = filtered
-          .map(
-            (p, idx) => `
-          <article class="card">
-            <div>
-              <div class="meta">
-                <span class="tag">${p.domain}</span>
-                ${p.upvotes > 0 ? `<span class="tag upvotes">▲ ${p.upvotes}</span>` : ''}
-                ${p.code_url ? `<span class="tag code">💻 Code</span>` : ''}
-                <span style="color:var(--muted);margin-left:auto;">${p.published}</span>
-              </div>
-              <h2 style="margin-top:10px;">${p.title}</h2>
-              <p class="authors" style="margin-top:6px;">${(p.authors || []).join(', ') || 'Unknown authors'}</p>
-              <p class="summary" style="margin-top:10px;">${p.summary}</p>
-            </div>
-            <div class="actions">
-              <a class="btn primary" href="${p.pdf_url}" target="_blank" rel="noopener">PDF</a>
-              <a class="btn" href="${p.abs_url}" target="_blank" rel="noopener">arXiv</a>
-              ${p.code_url ? `<a class="btn" href="${p.code_url}" target="_blank" rel="noopener">Code</a>` : ''}
-              <button class="btn" onclick="copyBib(${idx})">Copy BibTeX</button>
-            </div>
-          </article>`,
-          )
-          .join('');
-        window._visiblePapers = filtered;
-      }
-
-      window.copyBib = function (idx) {
-        const paper = window._visiblePapers?.[idx];
-        if (!paper?.bibtex) return;
-        navigator.clipboard.writeText(paper.bibtex);
-        showToast('BibTeX copied to clipboard!');
-      };
-
-      document.getElementById('search').addEventListener('input', render);
-      document.getElementById('filters').addEventListener('click', (e) => {
-        const btn = e.target.closest('.pill');
-        if (!btn) return;
-        document.querySelectorAll('.pill').forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        activeFilter = btn.dataset.filter;
-        render();
-      });
-
-      fetch('./data/latest.json')
-        .then((r) => r.json())
-        .then((data) => {
-          allPapers = data.papers || [];
-          document.getElementById('updatedAt').textContent = data.updated_at || '—';
-          document.getElementById('totalCount').textContent = data.total ?? allPapers.length;
-          document.getElementById('hfCount').textContent = data.hf_count ?? 0;
-          document.getElementById('codeCount').textContent = data.code_count ?? 0;
-          render();
-        });
-    </script>
+    <script src="./app.js?v=2"></script>
   </body>
 </html>
