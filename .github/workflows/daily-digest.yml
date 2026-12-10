@@ -1,4 +1,4 @@
-name: Daily AI Research Digest
+name: Daily AI Research Radar
 
 on:
   schedule:
@@ -18,15 +18,15 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch latest arXiv AI/ML papers
+      - name: Fetch latest Hugging Face & arXiv papers
         run: python3 digest.py
 
       - name: Commit new digest if updated
         run: |
           git config user.name "AM-mirzanejad"
           git config user.email "am.mirzanejad@gmail.com"
-          git add README.md digests/
+          git add README.md digests/ docs/data/ feed.xml
           if ! git diff --staged --quiet; then
-            git commit -m "docs(digest): update daily arXiv AI/ML research digest"
+            git commit -m "docs(radar): update daily AI Research Radar (HF + arXiv + BibTeX + RSS)"
             git push
           fi

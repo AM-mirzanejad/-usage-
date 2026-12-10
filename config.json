@@ -1,0 +1,17 @@
+{
+  "arxiv_categories": ["cs.AI", "cs.LG", "cs.CL", "cs.CV", "cs.RO"],
+  "max_arxiv_results": 25,
+  "max_hf_results": 25,
+  "tracked_keywords": [
+    "LLM",
+    "Agent",
+    "Reasoning",
+    "RAG",
+    "Diffusion",
+    "Multimodal",
+    "Reinforcement Learning",
+    "Transformer",
+    "Benchmark",
+    "ECG"
+  ]
+}
