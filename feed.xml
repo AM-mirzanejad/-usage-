@@ -4,156 +4,156 @@
     <title>AI Research Radar — Daily ML &amp; AI Digest</title>
     <link>https://github.com/AM-mirzanejad/ai-research-radar</link>
     <description>Daily curated Hugging Face Trending &amp; arXiv AI/ML papers with BibTeX &amp; code links.</description>
-    <lastBuildDate>2026-12-10</lastBuildDate>
+    <lastBuildDate>2026-12-11</lastBuildDate>
     <item>
-      <title>CausalViT: A Native Causal Vision Encoder at Million-Token Scale</title>
-      <link>https://arxiv.org/abs/2612.11463</link>
-      <guid isPermaLink="false">2612.11463</guid>
-      <description>[Trending HF] We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) pro... (PDF: https://arxiv.org/pdf/2612.11463.pdf)</description>
+      <title>3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications</title>
+      <link>https://arxiv.org/abs/2612.17181</link>
+      <guid isPermaLink="false">2612.17181</guid>
+      <description>[Trending HF] 3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D content. (PDF: https://arxiv.org/pdf/2612.17181.pdf)</description>
     </item>
     <item>
-      <title>WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales</title>
-      <link>https://arxiv.org/abs/2612.15097</link>
-      <guid isPermaLink="false">2612.15097</guid>
-      <description>[Trending HF] In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible output dimensions and supports text, images, visual documents, standalone audio, and native audio--vi... (PDF: https://arxiv.org/pdf/2612.15097.pdf)</description>
+      <title>Understanding and Harnessing Latent Knowledge in Large Foundation Models</title>
+      <link>https://arxiv.org/abs/2612.17246</link>
+      <guid isPermaLink="false">2612.17246</guid>
+      <description>[Trending HF] Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information. (PDF: https://arxiv.org/pdf/2612.17246.pdf)</description>
     </item>
     <item>
-      <title>Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications</title>
-      <link>https://arxiv.org/abs/2612.13254</link>
-      <guid isPermaLink="false">2612.13254</guid>
-      <description>[Trending HF] Coding agents are increasingly expected to build software from scratch, working from a natural language description of the program and making every design decision themselves. A benchmark in this setting should leave the design to the agent and use unit tests to check the correctness of the code. Existing benchmarks for code generation at... (PDF: https://arxiv.org/pdf/2612.13254.pdf)</description>
+      <title>MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos</title>
+      <link>https://arxiv.org/abs/2612.16918</link>
+      <guid isPermaLink="false">2612.16918</guid>
+      <description>[Trending HF] A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action models, and adapts with limited robot data to improve manipulation success. (PDF: https://arxiv.org/pdf/2612.16918.pdf)</description>
     </item>
     <item>
-      <title>ClickWise: From Target Presence to Actionability in GUI Grounding</title>
-      <link>https://arxiv.org/abs/2612.11116</link>
-      <guid isPermaLink="false">2612.11116</guid>
-      <description>[Trending HF] ClickWise evaluates GUI grounding by actionability, revealing that models often fail to refuse clicks on visible but blocked or disabled targets, while a training-free Ground-then-Judge approach improves click and refusal decisions. (PDF: https://arxiv.org/pdf/2612.11116.pdf)</description>
+      <title>Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement</title>
+      <link>https://arxiv.org/abs/2612.15230</link>
+      <guid isPermaLink="false">2612.15230</guid>
+      <description>[Trending HF] A search agent&#x27;s open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores underm... (PDF: https://arxiv.org/pdf/2612.15230.pdf)</description>
     </item>
     <item>
-      <title>CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction</title>
-      <link>https://arxiv.org/abs/2612.15486</link>
-      <guid isPermaLink="false">2612.15486</guid>
-      <description>[Trending HF] Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query ... (PDF: https://arxiv.org/pdf/2612.15486.pdf)</description>
+      <title>Planopolis: From a Single Layout to a Realistic 3D Urban World</title>
+      <link>https://arxiv.org/abs/2612.16851</link>
+      <guid isPermaLink="false">2612.16851</guid>
+      <description>[Trending HF] Planopolis generates detailed semantic urban meshes from semantic and height maps by cascading semantic conditioning across generation stages and using video diffusion for realistic, text-controllable urban appearances. (PDF: https://arxiv.org/pdf/2612.16851.pdf)</description>
     </item>
     <item>
-      <title>DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion</title>
-      <link>https://arxiv.org/abs/2612.15485</link>
-      <guid isPermaLink="false">2612.15485</guid>
-      <description>[Trending HF] DiFF3R recovers static content occluded by distractors by completing features in a 3D foundation model’s representation space using flow matching and cross-view cues, without requiring masks at inference. (PDF: https://arxiv.org/pdf/2612.15485.pdf)</description>
+      <title>Edit What Matters: Context-Aware Sparse Inference for Visual Editing</title>
+      <link>https://arxiv.org/abs/2612.16694</link>
+      <guid isPermaLink="false">2612.16694</guid>
+      <description>[Trending HF] SLICE accelerates pretrained image editors for local edits by running only selected image tokens and their context, with occasional dense evaluations to correct drift, achieving speedups without retraining. (PDF: https://arxiv.org/pdf/2612.16694.pdf)</description>
     </item>
     <item>
-      <title>Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work</title>
-      <link>https://arxiv.org/abs/2612.15352</link>
-      <guid isPermaLink="false">2612.15352</guid>
-      <description>[Trending HF] A new benchmark evaluates multimodal large language model agents over ten consecutive workdays in six realistic workplaces, testing continual interaction, cross-day memory, and self-improvement through reusable workspace notes and control code. (PDF: https://arxiv.org/pdf/2612.15352.pdf)</description>
+      <title>Agentic Video Motion Editing with Point Tracks</title>
+      <link>https://arxiv.org/abs/2612.17336</link>
+      <guid isPermaLink="false">2612.17336</guid>
+      <description>[Trending HF] An agentic framework edits video motion from text by converting source point tracks into target tracks and using a track-conditioned video-to-video model to generate and review the result. (PDF: https://arxiv.org/pdf/2612.17336.pdf)</description>
     </item>
     <item>
-      <title>MaskWM: Object-Centric World Modeling via Mask-Derived Geometry</title>
-      <link>https://arxiv.org/abs/2612.07627</link>
-      <guid isPermaLink="false">2612.07627</guid>
-      <description>[Trending HF] MaskWM is an object-centric world model that represents each tracked object with mask-derived 5D geometry and pooled appearance features, using a causal tracker and Transformer dynamics predictor to improve motion prediction and physical reasoning. (PDF: https://arxiv.org/pdf/2612.07627.pdf)</description>
+      <title>Real-Time VLAs with World Model Foresight</title>
+      <link>https://arxiv.org/abs/2612.17132</link>
+      <guid isPermaLink="false">2612.17132</guid>
+      <description>[Trending HF] WM4VLA forecasts execution-time observations with a horizon-conditioned world model to align asynchronous VLA inference and robot execution, enabling real-time control with lower latency. (PDF: https://arxiv.org/pdf/2612.17132.pdf)</description>
     </item>
     <item>
-      <title>The Erasure Index: Your Model Still Remembers What It Unlearned</title>
-      <link>https://arxiv.org/abs/2612.05870</link>
-      <guid isPermaLink="false">2612.05870</guid>
-      <description>[Trending HF] The Erasure Index distinguishes truly removed facts from merely hidden ones by measuring how quickly models relearn forgotten facts relative to learning invented facts, revealing that most apparent unlearning is hiding rather than removal. (PDF: https://arxiv.org/pdf/2612.05870.pdf)</description>
+      <title>KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning</title>
+      <link>https://arxiv.org/abs/2612.13730</link>
+      <guid isPermaLink="false">2612.13730</guid>
+      <description>[Trending HF] Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse MoE fine-tuning. We present KTransformers-FineTune (KT-FT), a heterogeneous fine-tuning system that replaces offloading ... (PDF: https://arxiv.org/pdf/2612.13730.pdf)</description>
     </item>
     <item>
-      <title>Training at Long Context via an Adaptive-Size Refreshable Memory</title>
-      <link>https://arxiv.org/abs/2612.10052</link>
-      <guid isPermaLink="false">2612.10052</guid>
-      <description>[Trending HF] A refreshable memory mechanism re-evaluates key-value pairs at window boundaries to form an adaptive recurrent KV cache, enabling long-context training and inference with accuracy comparable to full memory and improved efficiency. (PDF: https://arxiv.org/pdf/2612.10052.pdf)</description>
+      <title>DONK: Multiplayer World Models with Generative World State</title>
+      <link>https://arxiv.org/abs/2612.17162</link>
+      <guid isPermaLink="false">2612.17162</guid>
+      <description>[Trending HF] Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player&#x27;s actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an external state model. We present DONK, a multiplayer world mode... (PDF: https://arxiv.org/pdf/2612.17162.pdf)</description>
     </item>
     <item>
-      <title>A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning</title>
-      <link>https://arxiv.org/abs/2612.14375</link>
-      <guid isPermaLink="false">2612.14375</guid>
-      <description>[Trending HF] A reinforcement-learning prompt rewriter enables text-to-image models to generate anti-aesthetic images without negative prompts, improving anti-aesthetic strength and generalizing across styles and generators. (PDF: https://arxiv.org/pdf/2612.14375.pdf)</description>
+      <title>B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents</title>
+      <link>https://arxiv.org/abs/2612.16400</link>
+      <guid isPermaLink="false">2612.16400</guid>
+      <description>[Trending HF] B-MEM grounds skill use in an explicit natural-language belief state to assess and adapt retrieved skills, improving LLM agent reliability and efficiency across inference, reinforcement learning, and a production CLI agent. (PDF: https://arxiv.org/pdf/2612.16400.pdf)</description>
     </item>
     <item>
-      <title>MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design</title>
-      <link>https://arxiv.org/abs/2612.15467</link>
-      <guid isPermaLink="false">2612.15467</guid>
-      <description>[Trending HF] MixLoop enables efficient serving of looped language models across heterogeneous compute budgets by training depth-specific low-rank adapters on a shared recurrent backbone and co-designing scheduling and memory management. (PDF: https://arxiv.org/pdf/2612.15467.pdf)</description>
+      <title>Steer-S1: Scaling World-Action Models via Steerability Pretraining</title>
+      <link>https://arxiv.org/abs/2612.15277</link>
+      <guid isPermaLink="false">2612.15277</guid>
+      <description>[Trending HF] Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language-action models (VLAs) execute manipulati... (PDF: https://arxiv.org/pdf/2612.15277.pdf)</description>
     </item>
     <item>
-      <title>LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training</title>
-      <link>https://arxiv.org/abs/2612.03679</link>
-      <guid isPermaLink="false">2612.03679</guid>
-      <description>[Trending HF] LEAN is a lightweight, goal-aligned context compression framework for retrieval-augmented generation that balances answer quality, compression rate, and latency via supervised warm-up and reinforcement learning. (PDF: https://arxiv.org/pdf/2612.03679.pdf)</description>
+      <title>Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead</title>
+      <link>https://arxiv.org/abs/2612.17284</link>
+      <guid isPermaLink="false">2612.17284</guid>
+      <description>[Trending HF] Arrow of Time evaluation in video and world models is sensitive to asymmetric video codec artifacts, indicating that apparent temporal understanding can stem from codec shortcuts. (PDF: https://arxiv.org/pdf/2612.17284.pdf)</description>
     </item>
     <item>
-      <title>Learning to Reason over Long-Horizon Personal Visual Data</title>
-      <link>https://arxiv.org/abs/2612.15482</link>
-      <guid isPermaLink="false">2612.15482</guid>
-      <description>[Trending HF] A trainable agent answers questions over long personal photo histories by searching hierarchical evidence and using a modality-aware GRPO objective, achieving performance comparable to proprietary models. (PDF: https://arxiv.org/pdf/2612.15482.pdf)</description>
+      <title>TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation</title>
+      <link>https://arxiv.org/abs/2612.13194</link>
+      <guid isPermaLink="false">2612.13194</guid>
+      <description>[Trending HF] As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence. Most existing 3D style transfer methods match the low-level features of a single style image, often through time-consuming per-scene optimization, and therefore retexture the i... (PDF: https://arxiv.org/pdf/2612.13194.pdf)</description>
     </item>
     <item>
-      <title>Learning to Write Contextualized Visual Memories for Personal AI Agents</title>
-      <link>https://arxiv.org/abs/2612.15489</link>
-      <guid isPermaLink="false">2612.15489</guid>
-      <description>[Trending HF] A memory-writing agent trained with reinforcement learning and a dual reward transforms isolated image captions into personalized visual memories, improving downstream question answering while reducing token usage. (PDF: https://arxiv.org/pdf/2612.15489.pdf)</description>
+      <title>JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces</title>
+      <link>https://arxiv.org/abs/2611.40844</link>
+      <guid isPermaLink="false">2611.40844</guid>
+      <description>[Trending HF] JARVIS-Bench evaluates personal intelligence agents using real long-term multimodal user traces, personas, and implicit-preference surveys across four tasks, showing that memory and model scaling improve personalization but current LLMs remain far from robust personal intelligence. (PDF: https://arxiv.org/pdf/2611.40844.pdf)</description>
     </item>
     <item>
-      <title>MiniMax Code: Harness Engineering for Agent Efficiency</title>
-      <link>https://arxiv.org/abs/2612.13801</link>
-      <guid isPermaLink="false">2612.13801</guid>
-      <description>[Trending HF] Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores converge, per-task token cost varies nearly threefold. Because an agent that saves compute by exhausting its user merely shifts the bill into a human... (PDF: https://arxiv.org/pdf/2612.13801.pdf)</description>
+      <title>Unlocking Compositional Visual Generation via Reinforcement Learning</title>
+      <link>https://arxiv.org/abs/2612.16496</link>
+      <guid isPermaLink="false">2612.16496</guid>
+      <description>[Trending HF] We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora, and rollout sampling insufficiently ex... (PDF: https://arxiv.org/pdf/2612.16496.pdf)</description>
     </item>
     <item>
-      <title>MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving</title>
-      <link>https://arxiv.org/abs/2612.09588</link>
-      <guid isPermaLink="false">2612.09588</guid>
-      <description>[Trending HF] Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting dynamically across steps, retaining the full KV state remains essential, quickly exhausting GPU HBM and costly host DRAM. Offloading cold KV ... (PDF: https://arxiv.org/pdf/2612.09588.pdf)</description>
+      <title>Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation</title>
+      <link>https://arxiv.org/abs/2611.38678</link>
+      <guid isPermaLink="false">2611.38678</guid>
+      <description>[Trending HF] Causal Self Forcing trains few-step autoregressive video world models by having a Diffusion-Forcing teacher score on-policy student rollouts under noised history, improving long video generation over matched distillation baselines and larger models. (PDF: https://arxiv.org/pdf/2611.38678.pdf)</description>
     </item>
     <item>
-      <title>Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents</title>
-      <link>https://arxiv.org/abs/2609.27461</link>
-      <guid isPermaLink="false">2609.27461</guid>
-      <description>[Trending HF] Most existing visual CAPTCHAs remain spatially solvable: the required information is exposed by static appearance, local structure, and interface state. This assumption is weakened by advances in multimodal large language models (MLLMs) and Graphical User Interface (GUI) agents, which exhibit strong visual perception, reasoning, and brows... (PDF: https://arxiv.org/pdf/2609.27461.pdf)</description>
+      <title>How to Train a Frontier LLM-based ASR Model</title>
+      <link>https://arxiv.org/abs/2612.15931</link>
+      <guid isPermaLink="false">2612.15931</guid>
+      <description>[Trending HF] An end-to-end ASR system using CTC pre-training, supervised fine-tuning, and GRPO reinforcement learning achieves state-of-the-art English ASR performance in the 1-billion-parameter class while ablating key design choices. (PDF: https://arxiv.org/pdf/2612.15931.pdf)</description>
     </item>
     <item>
-      <title>ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA</title>
-      <link>https://arxiv.org/abs/2612.14415</link>
-      <guid isPermaLink="false">2612.14415</guid>
-      <description>[Trending HF] ProofKV builds a reusable evidence index to compose complete evidence chains within a KV-byte budget, improving compact long-context question answering over independent token scoring and prompt compression. (PDF: https://arxiv.org/pdf/2612.14415.pdf)</description>
+      <title>GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews</title>
+      <link>https://arxiv.org/abs/2612.07307</link>
+      <guid isPermaLink="false">2612.07307</guid>
+      <description>[Trending HF] LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches wh... (PDF: https://arxiv.org/pdf/2612.07307.pdf)</description>
     </item>
     <item>
-      <title>AuthorityKV: Preventing Authority Reversals in KV-Cache Compression</title>
-      <link>https://arxiv.org/abs/2612.14376</link>
-      <guid isPermaLink="false">2612.14376</guid>
-      <description>[Trending HF] A training-free rule, AuthorityKV, prevents cache compression from silently reversing instruction authority by prioritizing protected spans and evicting demoted spans, improving system-prompt compliance and injection resistance. (PDF: https://arxiv.org/pdf/2612.14376.pdf)</description>
+      <title>Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions</title>
+      <link>https://arxiv.org/abs/2609.38492</link>
+      <guid isPermaLink="false">2609.38492</guid>
+      <description>[Trending HF] A Lean 4 formalization verifies core permutation group algorithms, including Schreier-Sims, BSGS testing, partition refinement, and cyclotomic ring properties, with fully machine-checked proofs. (PDF: https://arxiv.org/pdf/2609.38492.pdf)</description>
     </item>
     <item>
-      <title>WaDi: Weight Direction-aware Distillation for Few-step Visual Generation</title>
-      <link>https://arxiv.org/abs/2612.12549</link>
-      <guid isPermaLink="false">2612.12549</guid>
-      <description>[Trending HF] A parameter-efficient diffusion distillation framework exploits low-rank directional weight changes via learnable rotations to produce one- and few-step image and video generators with fewer trained parameters. (PDF: https://arxiv.org/pdf/2612.12549.pdf)</description>
+      <title>EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization</title>
+      <link>https://arxiv.org/abs/2612.08451</link>
+      <guid isPermaLink="false">2612.08451</guid>
+      <description>[Trending HF] EffiMem reduces the cost of long-horizon multimodal agents by jointly optimizing compressed visual memory fidelity and cache-aware execution while preserving task performance. (PDF: https://arxiv.org/pdf/2612.08451.pdf)</description>
     </item>
     <item>
-      <title>Reading and Writing: Testing Natural Language as a Causal Channel for Refusal</title>
-      <link>https://arxiv.org/abs/2612.08720</link>
-      <guid isPermaLink="false">2612.08720</guid>
-      <description>[Trending HF] A pre-registered causal evaluation of a natural language autoencoder write-back channel shows it can move refusal in Qwen2.5-7B-Instruct while not establishing single-reading faithfulness and failing on Gemma-3-12B. (PDF: https://arxiv.org/pdf/2612.08720.pdf)</description>
+      <title>Preserving Task Principles in Recursive Self-Play</title>
+      <link>https://arxiv.org/abs/2612.14114</link>
+      <guid isPermaLink="false">2612.14114</guid>
+      <description>[Trending HF] Retention-Guided Self-Play improves language models&#x27; task performance and adherence to reasoning principles by generating and validating tasks while constraining updates with retained references. (PDF: https://arxiv.org/pdf/2612.14114.pdf)</description>
     </item>
     <item>
-      <title>StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory</title>
-      <link>https://arxiv.org/abs/2611.41415</link>
-      <guid isPermaLink="false">2611.41415</guid>
-      <description>[Trending HF] StreamTAP3D is a streaming framework that causally tracks 3D points from monocular RGB video with bounded memory, using hybrid long-short-term memory and coupled 2D-3D refinement to remain competitive without future frames. (PDF: https://arxiv.org/pdf/2611.41415.pdf)</description>
+      <title>Flow Model Post-Training as Representation Distribution Matching</title>
+      <link>https://arxiv.org/abs/2612.16508</link>
+      <guid isPermaLink="false">2612.16508</guid>
+      <description>[Trending HF] FlowRDM post-trains flow models by matching samples to reward-weighted feature distributions, improving visual generation and embodied control without reward gradients. (PDF: https://arxiv.org/pdf/2612.16508.pdf)</description>
     </item>
     <item>
-      <title>How Predictable Is Expert Routing in MoE Models?</title>
-      <link>https://arxiv.org/abs/2612.13265</link>
-      <guid isPermaLink="false">2612.13265</guid>
-      <description>[Trending HF] Mixture-of-Experts models show high predictability of expert routing for the next token that decays over longer horizons, and using this predictability can reduce decode time when caching experts. (PDF: https://arxiv.org/pdf/2612.13265.pdf)</description>
+      <title>OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling</title>
+      <link>https://arxiv.org/abs/2612.09231</link>
+      <guid isPermaLink="false">2612.09231</guid>
+      <description>[Trending HF] The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable. We present OmniDiM... (PDF: https://arxiv.org/pdf/2612.09231.pdf)</description>
     </item>
     <item>
-      <title>Steering Frozen Vision-Language-Action Policies via Training-Free Instruction Write-Back</title>
-      <link>https://arxiv.org/abs/2612.14234</link>
-      <guid isPermaLink="false">2612.14234</guid>
-      <description>[Trending HF] Vision-language-action (VLA) policies follow instructions reliably on training scenes. However, given a new instruction in a familiar scene, a frozen policy often starts toward the named object and drifts back to the side its training prior prefers in closed loop. On two mugs differing only in color, π_{0.5} aims its first action at the n... (PDF: https://arxiv.org/pdf/2612.14234.pdf)</description>
+      <title>Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images</title>
+      <link>https://arxiv.org/abs/2612.16118</link>
+      <guid isPermaLink="false">2612.16118</guid>
+      <description>[Trending HF] TrustCC enhances remote sensing image change captioning reliability by grounding scene-level semantics from a vision-language model and modeling asymmetric addition/removal changes, reducing object hallucination. (PDF: https://arxiv.org/pdf/2612.16118.pdf)</description>
     </item>
   </channel>
 </rss>
