@@ -5,6 +5,8 @@
     <a href="https://am-mirzanejad.github.io/ai-research-radar/"><img src="https://img.shields.io/badge/Live_Web_App-Search_%26_Copy_BibTeX-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Web App" /></a>
     <a href="./feed.xml"><img src="https://img.shields.io/badge/RSS_Feed-Subscribe-F59E0B?style=for-the-badge&logo=rss&logoColor=white" alt="RSS Feed" /></a>
     <a href="./digests/2026-12-11.bib"><img src="https://img.shields.io/badge/BibTeX-Download_Today-10B981?style=for-the-badge&logo=latex&logoColor=white" alt="BibTeX" /></a>
+    <img src="https://komarev.com/ghpvc/?username=AM-mirzanejad-ai-research-radar&label=Repo+Views&color=0F294A&style=for-the-badge" alt="Repo Views" />
+    <a href="https://github.com/AM-mirzanejad/ai-research-radar/graphs/traffic"><img src="https://img.shields.io/badge/Traffic-Insights-10B981?style=for-the-badge&logo=github" alt="Traffic Insights" /></a>
   </p>
 </div>
 
